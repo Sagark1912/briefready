@@ -17,7 +17,7 @@ import { faultIds, runFault } from './reliability/lab';
 
 export function createApp(run = analyze) {
   const app = express();
-  const isServerless = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME || process.env.BRIEFREADY_BROWSER_STORAGE === 'true');
+  const isServerless = Boolean(process.env.VERCEL || process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME || process.env.BRIEFREADY_BROWSER_STORAGE === 'true');
   app.disable('x-powered-by');
   app.set('trust proxy', Number(process.env.TRUST_PROXY_HOPS) || (isServerless ? 1 : false));
   app.use((_req, res, next) => {
