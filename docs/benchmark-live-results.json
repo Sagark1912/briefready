@@ -1,0 +1,301 @@
+{
+  "version": "BriefReady-Bench 1.0",
+  "config": {
+    "analyst": "qwen2.5:7b",
+    "reviewer": "qwen2.5-coder:3b",
+    "resourceMode": "standard",
+    "contextTokens": 4096,
+    "outputTokens": 512,
+    "timeoutMs": 300000,
+    "seed": 7
+  },
+  "method": "A primary proposals; B the same proposals plus reviewer assessment; C checked compiler output. Stages share model calls. Author-labeled synthetic cases.",
+  "cases": [
+    {
+      "id": "BR-01",
+      "raw": {
+        "primary": [
+          {
+            "category": "Unknown",
+            "categoryQuote": null,
+            "findings": [
+              {
+                "segmentId": "S1.1",
+                "dimension": "functionality",
+                "claim": "build a bakery website",
+                "quote": "Build a bakery website.",
+                "unclear": true
+              }
+            ]
+          }
+        ],
+        "secondary": [
+          {
+            "reviews": [
+              {
+                "candidateId": "REQ-001",
+                "assessment": "Supported",
+                "evidenceIds": [
+                  "S1.1"
+                ],
+                "reason": "The claim 'build a bakery website' matches the provided quote 'Build a bakery website.'",
+                "action": "None needed as the claim is directly supported by the quote in the source text.",
+                "conflictQuote": null,
+                "dependency": null,
+                "acceptanceTest": null
+              }
+            ]
+          }
+        ]
+      },
+      "systems": {
+        "A": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        },
+        "B": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        },
+        "C": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        }
+      },
+      "totalMs": 108652,
+      "peakRssBytes": 66949120,
+      "inference": [
+        {
+          "model": "qwen2.5:7b",
+          "milliseconds": 34401,
+          "outcome": "ok",
+          "promptTokens": 277,
+          "outputTokens": 77,
+          "loadMilliseconds": 14782,
+          "residentBytes": 5152041859,
+          "vramBytes": 2313546628
+        },
+        {
+          "model": "qwen2.5-coder:3b",
+          "milliseconds": 21094,
+          "outcome": "ok",
+          "promptTokens": 280,
+          "outputTokens": 114,
+          "loadMilliseconds": 7334,
+          "residentBytes": 2163568803,
+          "vramBytes": 2163568803
+        },
+        {
+          "model": "qwen2.5:7b",
+          "milliseconds": 31942,
+          "outcome": "ok",
+          "promptTokens": 277,
+          "outputTokens": 77,
+          "loadMilliseconds": 12730,
+          "residentBytes": 5152041859,
+          "vramBytes": 2313546628
+        },
+        {
+          "model": "qwen2.5-coder:3b",
+          "milliseconds": 20716,
+          "outcome": "ok",
+          "promptTokens": 280,
+          "outputTokens": 114,
+          "loadMilliseconds": 6993,
+          "residentBytes": 2163568803,
+          "vramBytes": 2163568803
+        }
+      ],
+      "coverage": {
+        "linked": 1,
+        "total": 1
+      },
+      "review": 0,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W001"
+      ],
+      "consistency": {
+        "repeats": 2,
+        "identicalClaims": true,
+        "identicalStatuses": true,
+        "identicalQuotes": true,
+        "identicalDecisions": true,
+        "runTimingsMs": [
+          55838,
+          52812
+        ]
+      }
+    },
+    {
+      "id": "BR-02",
+      "raw": {
+        "primary": [
+          {
+            "category": "Unknown",
+            "categoryQuote": null,
+            "findings": [
+              {
+                "segmentId": "S1.1",
+                "dimension": "deadline",
+                "claim": "Build a modern website quickly.",
+                "quote": "Build a modern website quickly.",
+                "unclear": true
+              }
+            ]
+          }
+        ],
+        "secondary": [
+          {
+            "reviews": [
+              {
+                "candidateId": "REQ-001",
+                "assessment": "Supported",
+                "evidenceIds": [
+                  "S1.1"
+                ],
+                "reason": "The claim matches the provided quote exactly.",
+                "action": "None needed as the claim is directly supported by the source text.",
+                "conflictQuote": null,
+                "dependency": null,
+                "acceptanceTest": null
+              }
+            ]
+          }
+        ]
+      },
+      "systems": {
+        "A": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        },
+        "B": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        },
+        "C": {
+          "supported": 1,
+          "produced": 1,
+          "expected": 1,
+          "unsupported": 0,
+          "accepted": 0,
+          "valid": 1,
+          "quotes": 1
+        }
+      },
+      "totalMs": 104494,
+      "peakRssBytes": 67620864,
+      "inference": [
+        {
+          "model": "qwen2.5:7b",
+          "milliseconds": 33607,
+          "outcome": "ok",
+          "promptTokens": 278,
+          "outputTokens": 76,
+          "loadMilliseconds": 14411,
+          "residentBytes": 5152041859,
+          "vramBytes": 2313546628
+        },
+        {
+          "model": "qwen2.5-coder:3b",
+          "milliseconds": 19414,
+          "outcome": "ok",
+          "promptTokens": 283,
+          "outputTokens": 100,
+          "loadMilliseconds": 7140,
+          "residentBytes": 2163568803,
+          "vramBytes": 2163568803
+        },
+        {
+          "model": "qwen2.5:7b",
+          "milliseconds": 31944,
+          "outcome": "ok",
+          "promptTokens": 278,
+          "outputTokens": 76,
+          "loadMilliseconds": 12824,
+          "residentBytes": 5152041859,
+          "vramBytes": 2313546628
+        },
+        {
+          "model": "qwen2.5-coder:3b",
+          "milliseconds": 19252,
+          "outcome": "ok",
+          "promptTokens": 283,
+          "outputTokens": 100,
+          "loadMilliseconds": 6953,
+          "residentBytes": 2163568803,
+          "vramBytes": 2163568803
+        }
+      ],
+      "coverage": {
+        "linked": 1,
+        "total": 1
+      },
+      "review": 0,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W001"
+      ],
+      "consistency": {
+        "repeats": 2,
+        "identicalClaims": true,
+        "identicalStatuses": true,
+        "identicalQuotes": true,
+        "identicalDecisions": true,
+        "runTimingsMs": [
+          53197,
+          51296
+        ]
+      }
+    }
+  ]
+}

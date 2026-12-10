@@ -1,0 +1,1334 @@
+{
+  "version": "BriefReady-Bench 1.0",
+  "system": "D · rule-based compiler",
+  "cases": [
+    {
+      "id": "BR-01",
+      "category": "Website Development",
+      "milliseconds": 116.12,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-02",
+      "category": "Website Development",
+      "milliseconds": 38.04,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W001"
+      ]
+    },
+    {
+      "id": "BR-03",
+      "category": "Website Development",
+      "milliseconds": 5.19,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-04",
+      "category": "Website Development",
+      "milliseconds": 4.47,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-05",
+      "category": "Website Development",
+      "milliseconds": 54.17,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-06",
+      "category": "Website Development",
+      "milliseconds": 7.18,
+      "counts": {
+        "supported": 1,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 1,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-07",
+      "category": "Website Development",
+      "milliseconds": 11.52,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-08",
+      "category": "Website Development",
+      "milliseconds": 2.09,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W006"
+      ]
+    },
+    {
+      "id": "BR-09",
+      "category": "Website Development",
+      "milliseconds": 1.81,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-10",
+      "category": "Website Development",
+      "milliseconds": 2.29,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-11",
+      "category": "Website Development",
+      "milliseconds": 6.48,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 67,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006",
+        "BR-W006"
+      ]
+    },
+    {
+      "id": "BR-12",
+      "category": "E-commerce Development",
+      "milliseconds": 14.09,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "feature_scope_payments",
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility",
+        "product_catalog",
+        "fulfillment"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-13",
+      "category": "E-commerce Development",
+      "milliseconds": 14.95,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility",
+        "product_catalog",
+        "fulfillment"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001",
+        "BR-I003"
+      ]
+    },
+    {
+      "id": "BR-14",
+      "category": "E-commerce Development",
+      "milliseconds": 2.98,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility",
+        "product_catalog",
+        "fulfillment",
+        "payment_method",
+        "payment_provider",
+        "payment_failure",
+        "refund_ownership"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-15",
+      "category": "E-commerce Development",
+      "milliseconds": 3.09,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 3,
+      "segments": 3,
+      "openDecisions": [
+        "feature_scope_payments",
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility",
+        "product_catalog",
+        "fulfillment"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001",
+        "BR-W005"
+      ]
+    },
+    {
+      "id": "BR-16",
+      "category": "E-commerce Development",
+      "milliseconds": 1.63,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "feature_scope_payments",
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "page_names",
+        "content_ownership",
+        "accessibility",
+        "fulfillment"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-17",
+      "category": "Mobile App Development",
+      "milliseconds": 12.24,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "deployment",
+        "offline_sync"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-18",
+      "category": "Mobile App Development",
+      "milliseconds": 1.1,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "deployment"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-19",
+      "category": "Mobile App Development",
+      "milliseconds": 1.36,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "platforms",
+        "deployment"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001",
+        "BR-I003"
+      ]
+    },
+    {
+      "id": "BR-20",
+      "category": "Mobile App Development",
+      "milliseconds": 1.84,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "platforms",
+        "deployment"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-21",
+      "category": "Software Development",
+      "milliseconds": 13.88,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "platforms"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W001"
+      ]
+    },
+    {
+      "id": "BR-22",
+      "category": "Software Development",
+      "milliseconds": 10.61,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "platforms"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-23",
+      "category": "Software Development",
+      "milliseconds": 2.16,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I003"
+      ]
+    },
+    {
+      "id": "BR-24",
+      "category": "Software Development",
+      "milliseconds": 3.78,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 2,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W008",
+        "BR-I001",
+        "BR-I003",
+        "BR-W008",
+        "BR-E001",
+        "BR-E001"
+      ]
+    },
+    {
+      "id": "BR-25",
+      "category": "Graphic Design",
+      "milliseconds": 8.72,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "branding"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-26",
+      "category": "Graphic Design",
+      "milliseconds": 1.67,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "branding",
+        "file_formats"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W001"
+      ]
+    },
+    {
+      "id": "BR-27",
+      "category": "Graphic Design",
+      "milliseconds": 1.73,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "branding",
+        "file_formats"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-28",
+      "category": "UI/UX Design",
+      "milliseconds": 6.91,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "screens",
+        "prototype"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-29",
+      "category": "UI/UX Design",
+      "milliseconds": 1.31,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-30",
+      "category": "AI/ML",
+      "milliseconds": 5.98,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "dataset",
+        "evaluation",
+        "retention_policy"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W006"
+      ]
+    },
+    {
+      "id": "BR-31",
+      "category": "AI/ML",
+      "milliseconds": 5.12,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "dataset",
+        "evaluation"
+      ],
+      "diagnostics": [
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-32",
+      "category": "Embedded Systems",
+      "milliseconds": 11.59,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "operating_environment",
+        "device_interface"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-33",
+      "category": "IoT Projects",
+      "milliseconds": 14.82,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "device_provisioning",
+        "disconnect_behavior"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-34",
+      "category": "Video Editing",
+      "milliseconds": 1.53,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-W006"
+      ]
+    },
+    {
+      "id": "BR-35",
+      "category": "Marketing",
+      "milliseconds": 9.5,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 2,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 0,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities",
+        "channels",
+        "performance_metrics"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I001"
+      ]
+    },
+    {
+      "id": "BR-36",
+      "category": "Content Creation",
+      "milliseconds": 0.7,
+      "counts": {
+        "supported": 0,
+        "produced": 0,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 0,
+        "quotes": 0
+      },
+      "review": 0,
+      "coverage": 0,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-W006",
+        "BR-W006"
+      ]
+    },
+    {
+      "id": "BR-37",
+      "category": "General",
+      "milliseconds": 2.62,
+      "counts": {
+        "supported": 2,
+        "produced": 2,
+        "expected": 2,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 2,
+        "quotes": 2
+      },
+      "review": 2,
+      "coverage": 2,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002",
+        "BR-I001",
+        "BR-I002",
+        "BR-E001",
+        "BR-E002",
+        "BR-E001",
+        "BR-E002"
+      ]
+    },
+    {
+      "id": "BR-38",
+      "category": "General",
+      "milliseconds": 1.5,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-39",
+      "category": "General",
+      "milliseconds": 1.31,
+      "counts": {
+        "supported": 1,
+        "produced": 1,
+        "expected": 1,
+        "unsupported": 0,
+        "accepted": 1,
+        "valid": 1,
+        "quotes": 1
+      },
+      "review": 0,
+      "coverage": 1,
+      "segments": 1,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-I001",
+        "BR-I002"
+      ]
+    },
+    {
+      "id": "BR-40",
+      "category": "Unknown",
+      "milliseconds": 0.47,
+      "counts": {
+        "supported": 0,
+        "produced": 0,
+        "expected": 0,
+        "unsupported": 0,
+        "accepted": 0,
+        "valid": 0,
+        "quotes": 0
+      },
+      "review": 0,
+      "coverage": 0,
+      "segments": 2,
+      "openDecisions": [
+        "objective",
+        "deliverables",
+        "budget",
+        "deadline",
+        "acceptance_criteria",
+        "audience",
+        "responsibilities"
+      ],
+      "diagnostics": [
+        "BR-W006"
+      ]
+    }
+  ]
+}
