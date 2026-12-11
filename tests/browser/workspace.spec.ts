@@ -210,7 +210,10 @@ test('serverless browser storage saves and reopens projects in IndexedDB and fai
   await page.getByRole('button',{name:'Help & Tour'}).filter({visible:true}).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.getByRole('button',{name:'Next',exact:true}).click();
-  await expect(page.getByRole('heading',{name:/2\. Inspect Compiler/})).toBeVisible();
+  await expect(page.getByRole('heading',{name:/2\. Check Compiler/})).toBeVisible();
   await page.getByRole('button',{name:'Close help tour'}).click();
   await expect(page.getByRole('dialog')).toBeHidden();
+  await page.getByRole('button',{name:'Help & Tour'}).filter({visible:true}).click();
+  await expect(page.getByRole('heading',{name:/1\. Read your verified counts/})).toBeVisible();
+  await page.getByRole('button',{name:'Close help tour'}).click();
 });
