@@ -197,7 +197,9 @@ input[type=checkbox]{width:17px;height:17px;accent-color:var(--green);flex:none}
 .compiler-diagnostics{border-radius:.7rem;background:#142d26;color:#f7f6f0;padding:1rem 1.6rem;margin-block:1rem}
 .compiler-diagnostics .quiet{color:#b7c9ba}
 .tour-backdrop{position:fixed;inset:0;z-index:100;background:rgba(20,45,38,.55);display:grid;place-items:center;padding:1rem}
-.tour-modal{width:min(560px,100%);padding:1.5rem;background:#fff;border-radius:1rem;box-shadow:0 24px 60px rgba(20,45,38,.22);display:grid;gap:.85rem}
+.tour-spotlight{position:fixed;z-index:100;border-radius:.75rem;border:2.5px solid #b79a54;box-shadow:0 0 0 9999px rgba(20,45,38,.52);pointer-events:none;transition:top .2s ease,left .2s ease,width .2s ease,height .2s ease}
+.tour-popover{position:fixed;z-index:101;padding:1.15rem;background:#fff;border-radius:.9rem;box-shadow:0 20px 50px rgba(20,45,38,.28);display:grid;gap:.65rem;border:1px solid #dfe5de}
+.tour-popover h2{font-size:1.15rem;margin:0}
 .tour-head,.tour-foot{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
 .tour-steps{display:flex;gap:.4rem;flex-wrap:wrap}
 .tour-dot{width:2rem;height:2rem;border-radius:999px;border:1px solid #dfe5de;background:#f7f6f0;color:#173d32;font-weight:600;cursor:pointer}
