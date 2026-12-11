@@ -206,4 +206,11 @@ test('serverless browser storage saves and reopens projects in IndexedDB and fai
   await page.getByRole('button',{name:'List saved projects'}).filter({visible:true}).click();
   await page.getByRole('button',{name:'Open IndexedDB QA project'}).click();
   await expect(page.getByRole('heading',{name:'Overview',exact:true})).toBeVisible();
+  await expect(page.getByText('WHAT TO DO NEXT')).toBeVisible();
+  await page.getByRole('button',{name:'Help & Tour'}).filter({visible:true}).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.getByRole('button',{name:'Next',exact:true}).click();
+  await expect(page.getByRole('heading',{name:/2\. Check Overview/})).toBeVisible();
+  await page.getByRole('button',{name:'Close help tour'}).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
 });

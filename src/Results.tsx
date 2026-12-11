@@ -1,5 +1,5 @@
 import { CircleAlert, ClipboardList, FileCheck2, FileText, LayoutDashboard, Link2, MessageSquare, Radar, ShieldCheck, Network, Layers, SlidersHorizontal } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Analysis, BriefSection, Finding, Input } from '../shared/contracts';
 import { EvidenceExplorer, Questions, Requirements, type Amendment, type Amendments, type QuestionEdit, type QuestionEdits } from './ReviewPanels';
 import { BriefEditor, Checklist } from './BriefEditor';
@@ -46,12 +46,15 @@ const groups: {label:string;tabs:Tab[]}[]=[
   {label:'System',tabs:['Reliability Lab']}
 ];
 
-export function Results({ analysis, input, busy, project,changeProject,openProject,clearWorkspace,reanalyze,onRetry,onFallback,storageMode='sqlite' }: {
+export function Results({ analysis, input, busy, project,changeProject,openProject,clearWorkspace,reanalyze,onRetry,onFallback,storageMode='sqlite',jumpTab }: {
   analysis: Analysis; input: Input; busy: boolean; project?:ProjectRecord;changeProject:(project:ProjectRecord|undefined)=>void;
   openProject:(project:ProjectRecord)=>void;clearWorkspace:()=>void;reanalyze: (clarifications: Input['clarifications'],current:Analysis) => void;
-  onRetry?: () => void; onFallback?: () => void; storageMode?: 'sqlite' | 'browser';
+  onRetry?: () => void; onFallback?: () => void; storageMode?: 'sqlite' | 'browser'; jumpTab?: { name: string; nonce: number };
 }) {
   const [tab, setTab] = useState<Tab>('Overview');
+  useEffect(() => {
+    if (jumpTab && tabs.some(([name]) => name === jumpTab.name)) setTab(jumpTab.name as Tab);
+  }, [jumpTab]);
   const [selected, setSelected] = useState('');
   const [selectedQuote, setSelectedQuote] = useState(0);
   const [question, setQuestion] = useState('');
@@ -121,6 +124,21 @@ export function Results({ analysis, input, busy, project,changeProject,openProje
       <p className="copy-feedback" role="status">{notice}</p>
       {tab === 'Overview' && <div className="stack">
         {analysis.compiler?.origin==='Source-only' && <p className="notice">Rule-based mode is active. Complex language interpretation is limited until a local AI model becomes available.</p>}
+        <section className="panel padded">
+          <p className="eyebrow">WHAT TO DO NEXT</p>
+          <p>
+            {analysis.counts['Needs Review'] || analysis.counts.Missing || current.questions.length
+              ? `You have ${analysis.counts['Needs Review'] ?? 0} item(s) needing review, ${analysis.counts.Missing ?? 0} missing decision(s), and ${current.questions.length} prioritized clarification question(s). Review the evidence, ask the client any open questions, and approve your scope before exporting.`
+              : 'All tracked items are reviewed. Check Readiness and export your Project Brief.'}
+          </p>
+          <div className="actions">
+            {compiler && <button type="button" className="button" onClick={()=>navigate('Compiler')}>Review Compiler</button>}
+            <button type="button" className="button" onClick={()=>navigate('Evidence Explorer')}>Inspect Evidence</button>
+            <button type="button" className="button primary" onClick={()=>navigate('Clarification Questions')}>Answer Clarification Questions</button>
+            <button type="button" className="button" onClick={()=>navigate('Scope Simulator')}>Simulate Scope</button>
+            <button type="button" className="button" onClick={()=>navigate('Project Brief')}>Open Project Brief</button>
+          </div>
+        </section>
         {analysis.local && <LocalReportPanel report={analysis.local} onRetry={onRetry} onFallback={onFallback} busy={busy}/>}
         <div className="panel padded"><h2>Project summary</h2><p>{analysis.project.summary}</p><div className="stat-grid">
           <button className="stat-link" onClick={()=>navigate('Requirements')}><strong>{analysis.requirements.length}</strong><span>Validated findings</span></button>

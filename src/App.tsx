@@ -3,6 +3,7 @@ import { ArrowRight, Clipboard, FileText, Info, LoaderCircle, ScanLine, Sparkles
 import { MotionConfig, motion } from 'motion/react';
 import { categories, MAX_INPUT, privacyNotice, type Analysis, type AnalysisMode, type Input, type LocalStage } from '../shared/contracts';
 import { examples, Header, Landing } from './Shell';
+import { HelpTourModal } from './HelpTour';
 import { LocalSettingsPanel, readAnalysis } from './LocalInference';
 import { ProjectsPanel } from './ProjectsPanel';
 import type { ProjectRecord } from '../shared/project';
@@ -31,6 +32,8 @@ export function App() {
   const [storageMode, setStorageMode] = useState<'sqlite' | 'browser'>('sqlite');
   const [accessCodeRequired, setAccessCodeRequired] = useState(false);
   const [accessCode, setAccessCode] = useState('');
+  const [tourOpen, setTourOpen] = useState(false);
+  const [jumpTab, setJumpTab] = useState<{ name: string; nonce: number }>();
   const active = useRef<AbortController | null>(null);
   const workspace = ['#workspace','#results'].includes(route);
 
@@ -113,9 +116,15 @@ export function App() {
   }
 
   return <MotionConfig reducedMotion="user">
-    {!workspace && <Landing />}
+    <HelpTourModal
+      open={tourOpen}
+      onClose={() => setTourOpen(false)}
+      canNavigateTabs={Boolean(result)}
+      onNavigateTab={name => { location.hash = 'results'; setJumpTab({ name, nonce: Date.now() }); }}
+    />
+    {!workspace && <Landing onHelp={() => setTourOpen(true)} />}
     <div hidden={!workspace}>
-      <Header workspace/>
+      <Header workspace onHelp={() => setTourOpen(true)}/>
       <div className="wrap feedback">
         {error && <div className="error">
           <p role="alert">{error}</p>
@@ -167,6 +176,7 @@ export function App() {
             onRetry={()=>void submit(result.input,false,false,result.analysis)}
             onFallback={()=>void submit(result.input,false,true,result.analysis)}
             storageMode={storageMode}
+            jumpTab={jumpTab}
             reanalyze={(clarifications,current)=>submit({ ...result.input, clarifications },true,result.sourceOnly,current)}/>
         </Suspense>
       </motion.div>}

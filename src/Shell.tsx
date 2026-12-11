@@ -1,5 +1,6 @@
 import { ArrowRight, Braces, ChevronDown, ClipboardList, FileCheck2, Fingerprint, Layers3, Link2, ScanLine, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
+import { HelpTourButton } from './HelpTour';
 
 export const steps = ['Understand the request','Extract requirements','Detect ambiguity','Identify missing scope','Verify evidence','Prepare questions','Build the project brief'];
 export const examples = [
@@ -14,13 +15,16 @@ export function Brand() {
   return <a className="brand" href="#home"><img src="/favicon.svg" alt="" width="38" height="38"/><span>BriefReady</span></a>;
 }
 
-export function Header({ workspace }: { workspace: boolean }) {
+export function Header({ workspace, onHelp }: { workspace: boolean; onHelp?: () => void }) {
   return <header className="site-header"><div className="wrap header-inner">
     <Brand />
-    {workspace ? <a className="text-link" href="#home">Product home</a> : <>
-      <nav className="marketing-nav" aria-label="Main navigation"><a href="#features">Features</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav>
-      <a className="button primary nav-cta" href="#workspace">Open workspace <ArrowRight size={16}/></a>
-    </>}
+    <div className="actions">
+      {onHelp && <HelpTourButton onOpen={onHelp} />}
+      {workspace ? <a className="text-link" href="#home">Product home</a> : <>
+        <nav className="marketing-nav" aria-label="Main navigation"><a href="#features">Features</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav>
+        <a className="button primary nav-cta" href="#workspace">Open workspace <ArrowRight size={16}/></a>
+      </>}
+    </div>
   </div></header>;
 }
 
@@ -29,13 +33,13 @@ const demo = [
   { text: 'Can you make a logo for my coffee shop? Something clean and professional. We’ll send over the color palette.', evidence: 'We’ll send over the color palette', claim: 'Client will provide the color palette', ambiguous: '“Clean and professional” style', missing: 'Final file formats' }
 ];
 
-export function Landing() {
+export function Landing({ onHelp }: { onHelp?: () => void }) {
   const [choice, setChoice] = useState(0);
   const [highlight, setHighlight] = useState(false);
   const item = demo[choice];
   const [before, after] = item.text.split(item.evidence);
   return <>
-    <Header workspace={false}/>
+    <Header workspace={false} onHelp={onHelp}/>
     <main>
       <section className="hero wrap">
         <div className="hero-copy">
