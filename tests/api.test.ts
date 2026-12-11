@@ -90,3 +90,18 @@ test('health reports browser storage and access code enforcement protects AI end
   }
 });
 
+test('Netlify serverless handler processes POST /api/compile-source without socket IP', async () => {
+  const { handler } = await import('../netlify/functions/api');
+  const res = await handler({
+    httpMethod: 'POST',
+    path: '/api/compile-source',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ request: 'Build a five-page website.', category: null, clarifications: [] }),
+    isBase64Encoded: false
+  }, {}) as { statusCode: number; body: string };
+  assert.equal(res.statusCode, 200);
+  const parsed = JSON.parse(res.body);
+  assert.equal(parsed.compiler.origin, 'Source-only');
+  assert.equal(parsed.counts.Confirmed, 1);
+});
+

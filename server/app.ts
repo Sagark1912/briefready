@@ -1,5 +1,5 @@
 import express from 'express';
-import rateLimit from 'express-rate-limit';
+import rateLimit, { ipKeyGenerator } from 'express-rate-limit';
 import { inputSchema } from '../shared/contracts';
 import { analyze } from './analysis';
 import { AnalysisError, analysisProvider } from './provider';
@@ -68,7 +68,15 @@ export function createApp(run = analyze) {
     }
     next();
   };
-  const limiter = rateLimit({ windowMs: 60000, limit: 6, standardHeaders: 'draft-8', legacyHeaders: false, message: { error: 'Too many analysis requests. Wait one minute and retry.' } });
+  const limiter = rateLimit({
+    windowMs: 60000,
+    limit: 6,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+    validate: { ip: false, trustProxy: false },
+    keyGenerator: req => ipKeyGenerator(req.get('x-nf-client-connection-ip')?.trim() || req.get('x-forwarded-for')?.split(',')[0]?.trim() || req.ip || '127.0.0.1'),
+    message: { error: 'Too many analysis requests. Wait one minute and retry.' }
+  });
   app.post('/api/verify-manual',limiter,express.json({limit:'300kb'}),(req,res)=>{
     const payload=z.object({input:inputSchema,claim:z.string().trim().min(1).max(1000),quote:z.string().trim().min(1).max(3000),segmentId:z.string().max(60),dimension:z.string().max(80)}).safeParse(req.body);
     if(!payload.success) {res.status(400).json({error:'Choose a source passage and enter a requirement with its verbatim quotation.'});return;}
