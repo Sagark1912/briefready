@@ -158,7 +158,9 @@ export function Results({ analysis, input, busy, project,changeProject,openProje
       {tab === 'Dependency Graph' && <ScopeGraph graph={scope.graph}/>}
       {tab === 'Scope Simulator' && <ScopeSimulator baseline={scope} preview={changes=>evaluateScope({analysis,manualCategory,excludedIds:removed,plan:{...applyScenario(plan,changes),approved:false}})} apply={changes=>{setPlan(previous=>applyScenario(previous,changes));setScopeApproved(false);}}/>}
       {tab === 'Hidden Scope' && <ScopeIceberg report={scope}/>}
-      {tab === 'Clarification Questions' && <div className="stack"><section className="panel padded"><div className="form-fields">
+      {tab === 'Clarification Questions' && <div className="stack"><section className="panel padded">
+        <p className="quiet">Copy the client message below to send these questions, type the client’s replies in the answer boxes, and click <strong>Reanalyze with answers</strong> to update your verified scope.</p>
+        <div className="form-fields">
         <label>Question mode<select value={questionMode} onChange={event=>setQuestionMode(event.target.value as QuestionMode)}>
           <option value="essential">Essential questions</option><option value="balanced">Balanced questions</option><option value="detailed">Detailed review</option></select></label>
         <label>Question limit<input type="number" min="1" max="100" value={questionLimit} onChange={event=>setQuestionLimit(Math.max(1,Math.min(100,Number(event.target.value)||1)))}/></label></div>
