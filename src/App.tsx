@@ -142,6 +142,7 @@ export function App() {
         <p className="eyebrow"><span className="small-dot"/> ANALYSIS WORKSPACE</p>
         <h1>Analyze a client request.</h1>
         <p className="lede">Paste the message as you received it. BriefReady will link findings to the original wording and surface decisions that need a conversation.</p>
+        <p className="notice"><span>New to BriefReady? Press <strong>Help &amp; Tour</strong> in the top bar—or</span> <button type="button" className="plain-link" onClick={() => setTourOpen(true)}>start the interactive walkthrough</button> <span>to see every step.</span></p>
         <div className="actions"><button className="button" onClick={loadDemo}>Load competition demo</button>
           {demo && <p className="quiet">Synthetic competition scenario · Choose local analysis or source-only compilation below.</p>}</div>
         <details className="panel padded"><summary>Open or import a saved project</summary><ProjectsPanel project={project} change={setProject} open={openProject} clear={clearWorkspace} storageMode={storageMode}/></details>
